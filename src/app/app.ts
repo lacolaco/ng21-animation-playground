@@ -8,5 +8,5 @@ import { RouterOutlet } from '@angular/router';
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('ng21-aniamtion-playground');
+  protected readonly title = signal('ng21-animation-playground');
 }

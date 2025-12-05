@@ -6,7 +6,7 @@
   },
   "newProjectRoot": "projects",
   "projects": {
-    "ng21-aniamtion-playground": {
+    "ng21-animation-playground": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "ng21-aniamtion-playground:build:production"
+              "buildTarget": "ng21-animation-playground:build:production"
             },
             "development": {
-              "buildTarget": "ng21-aniamtion-playground:build:development"
+              "buildTarget": "ng21-animation-playground:build:development"
             }
           },
           "defaultConfiguration": "development"
