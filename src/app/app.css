@@ -1,0 +1,17 @@
+:host {
+  display: block;
+}
+
+.btn-base {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background-color: white;
+  color: #2563eb;
+  border: 1px solid #2563eb;
+  border-radius: 0.25rem;
+  transition: all 0.15s;
+}
+
+.btn-base:hover {
+  background-color: #eff6ff;
+}
